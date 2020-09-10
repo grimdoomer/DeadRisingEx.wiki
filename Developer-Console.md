@@ -21,7 +21,7 @@ Spawns the specified item at the player's position. For a list of spwnable item 
 ### Spawn Object
 `spawn_object <object name> [archive path]`
 
-Spawns the specified object at the players position. The object name parameter is the name of the class object you want to spawn, ex: uVehicleOm09. For a list of object names you can use with this command please see <TODO>. When using an object name from this list you do **not** need to use the archive path parameter.
+Spawns the specified object at the players position. The object name parameter is the name of the class object you want to spawn, ex: uVehicleOm09. For a list of object names you can use with this command please see [[Object IDs|Object IDs]]. When using an object name from this list you do **not** need to use the archive path parameter.
 
 The archive path parameter is the archive file path for the object. For example, the archive file path for the red car is arc\rom\om\om0009\om0009. This parameter is intended to be used for objects **not** listed in the link above and is needed to spawn objects that are not loaded in the current area. Spawning an object that has not been loaded can cause the game to crash.
 
