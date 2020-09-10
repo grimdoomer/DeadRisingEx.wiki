@@ -1,0 +1,21 @@
+The developer console is a separate window that opens when you start Dead Rising and allows you to use text commands to change game behavior. This is mostly a research tool to help me reverse engineer the game and inspect various objects as I test new features. But there are some commands that general users might find useful while playing the game or testing their mods.
+
+## Enabling the developer console
+The developer console can be enabled from the Settings dialog in the DeadRisingEx launcher:
+
+## Console commands
+Below is a list of console commands, what they do, and what parameters they take. When using the console commands it is important to note that some of these commands can crash your game if used incorrectly. These are intended for research purposes so avoid using them if you are afraid of losing any unsaved game progress.
+
+Some console commands take parameters which are outlined in <> brackets, optional parameters are outlined in [] brackets. When typing the command into the developer console do not include the brackets.
+
+### Spawn Item
+`spawn_item <item id>`
+
+Spawns the specified item at the player's position. Not all items are spawnable using the spawn_item command, for things like vehicles and npcs you will need to use spawn_object instead. For a list of item ids please see:
+
+### Spawn Object
+`spawn_object <object name> [archive path]`
+
+Spawns the specified object at the players position. The object name parameter is the code class name of the object you want to spawn. For a list of object names you can use with this command please see <TODO>. When using an object name from this list you do **not** need to use the archive path parameter.
+
+The archive path parameter is the archive file path for the object. For example, the archive file path for the red car is arc\rom\om\om0009\om0009. This parameter is intended to be used for objects **not** listed in the link above and is needed to spawn objects that are not loaded in the current area. Spawning an object that has not been loaded can cause the game to crash.
