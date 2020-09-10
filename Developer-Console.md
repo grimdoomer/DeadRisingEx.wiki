@@ -2,11 +2,15 @@ The developer console is a separate window that opens when you start Dead Rising
 
 ## Enabling the developer console
 The developer console can be enabled from the Settings dialog in the DeadRisingEx launcher:
+![](/Images/settings.png)
 
 ## Console commands
 Below is a list of console commands, what they do, and what parameters they take. When using the console commands it is important to note that some of these commands can crash your game if used incorrectly. These are intended for research purposes so avoid using them if you are afraid of losing any unsaved game progress.
 
 Some console commands take parameters which are outlined in <> brackets, optional parameters are outlined in [] brackets. When typing the command into the developer console do not include the brackets.
+
+* [spawn_item](#spawn-item)
+* [spawn_object](#spawn-object)
 
 ### Spawn Item
 `spawn_item <item id>`
