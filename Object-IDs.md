@@ -128,7 +128,6 @@ Below is a list of object class names that can be used with the spawn_object com
 |uNpc9c|arc\rom\npc\npc9c\npc9c|
 |uNpc9d|arc\rom\npc\npc9d\npc9d|
 |uNpc9e|arc\rom\npc\npc9e\npc9e|
-|uVehicleOm02|arc\rom\om\om0002\om0002|
 |uVehicleOm09|arc\rom\om\om0009\om0009|
 |uVehicleOm98|arc\rom\om\om0098\om0098|
 |uVehicleOm99|arc\rom\om\om0099\om0099|
