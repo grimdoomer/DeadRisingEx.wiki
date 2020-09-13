@@ -5,6 +5,10 @@ The developer console can be enabled from the Settings dialog in the DeadRisingE
 
 [[https://github.com/grimdoomer/DeadRisingEx/blob/master/Images/settings.png]]
 
+When you start the game with the developer console enabled a command prompt-looking window will open up when Dead Rising starts. This is the developer console and where you will type in all of the console commands you use. It is recommended to run the game in windowed mode in order to make Alt+Tab'ing to the console window easier. Eventually the console window will be changed to render in-game so there will be no need to Alt+Tab to a secondary window, but this is a future feature that is not yet complete.
+
+[[https://github.com/grimdoomer/DeadRisingEx/blob/master/Images/consolewindow.png]]
+
 ## Console commands
 Below is a list of console commands, what they do, and what parameters they take. When using the console commands it is important to note that some of these commands can crash your game if used incorrectly. These are intended for research purposes so avoid using them if you are afraid of losing any unsaved game progress.
 
