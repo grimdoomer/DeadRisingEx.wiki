@@ -17,7 +17,8 @@ Some console commands take parameters which are outlined in <> brackets, optiona
 #### Areas:
 * [load_area](#load-area)
 
-#### Objects/Items:
+#### Spawning Objects/Items:
+* [enable_zombie_spawner](#enable-zombie-spawner)
 * [spawn_item](#spawn-item)
 * [spawn_object](#spawn-object)
 
@@ -81,3 +82,8 @@ Suspends the specified movement line from updating, the line number must be betw
 `resume_move_line <line number>`
 
 Resumes a paused move line so it will run updates, the line number must be between 0 and 31 inclusive. To see what objects are in a move line use the [print_move_lines](#print-move-lines) command. A movement line is a group of entities that the game is actively updating, this can be enemies, npcs, items, lighting, the player, etc.
+
+### Enable zombie spawner
+`enable_zombie_spawner`
+
+Enables the zombie spawner debug option. Pressing down on the left thumb-stick on the controller will spawn a bunch of zombies in the players immediate area. Must have a controller connected to use.
