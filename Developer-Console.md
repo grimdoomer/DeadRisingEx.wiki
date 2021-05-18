@@ -14,8 +14,21 @@ Below is a list of console commands, what they do, and what parameters they take
 
 Some console commands take parameters which are outlined in <> brackets, optional parameters are outlined in [] brackets. When typing the command into the developer console do not include the brackets.
 
+#### Areas:
+* [load_area](#load-area)
+
+#### Objects/Items:
 * [spawn_item](#spawn-item)
 * [spawn_object](#spawn-object)
+
+#### Move lines:
+* [print_move_lines](#print-move-lines)
+* [pause_move_line](#pause-move-line)
+* [resume_move_line](#resume-move-line)
+
+#### Misc:
+* [print_mem_stats](#print-memory-stats)
+
 
 ### Spawn Item
 `spawn_item <item id>`
@@ -30,3 +43,41 @@ Spawns the specified object at the players position. The object name parameter i
 The archive path parameter is the archive file path for the object. For example, the archive file path for the red car is arc\rom\om\om0009\om0009. This parameter is intended to be used for objects **not** listed in the link above and is needed to spawn objects that are not loaded in the current area. Spawning an object that has not been loaded can cause the game to crash.
 
 Any object that inherits uSnatcherModel can be spawned using this command.
+
+### Load Area
+`load_area <area name>`
+
+Loads the specified area, area name can be one of the following:
+Area name | Description
+--------- | -----------
+s100 | Entrance Plaza
+s200 | Paradise Plaza
+s300 | Wonderland Plaza
+s400 | North Plaza
+s500 | Seon's Food & Stuff
+s600 | Maintenance Tunnels
+s700 | Leisure Park
+s800 | Al Fresca Plaza
+s900 | Intro cut scene area (doesn't work)
+sa00 | Food Court
+sb00 | Military area
+
+### Print memory stats
+`print_mem_stats`
+
+Prints memory statistics for the game's memory pools.
+
+### Print move lines
+`print_move_lines`
+
+Prints each "movement line" and all objects in each line. A movement line is a group of entities that the game is actively updating, this can be enemies, npcs, items, lighting, the player, etc.
+
+### Pause move line
+`pause_move_line <line number>
+
+Suspends the specified movement line from updating, the line number must be between 0 and 31 inclusive. To see what objects are in a move line use the [print_move_lines](#print-move-lines) command. A movement line is a group of entities that the game is actively updating, this can be enemies, npcs, items, lighting, the player, etc.
+
+### Resume move line
+`resume_move_line <line number>`
+
+Resumes a paused move line so it will run updates, the line number must be between 0 and 31 inclusive. To see what objects are in a move line use the [print_move_lines](#print-move-lines) command. A movement line is a group of entities that the game is actively updating, this can be enemies, npcs, items, lighting, the player, etc.
