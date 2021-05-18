@@ -15,7 +15,7 @@ Any mods with a check mark next to them will be loaded when the game starts. To 
 The graphics tab has settings that change how the game renders and can be used to enable tweaks to increase graphics memory or enable fixes for graphics bugs in the vanilla version of the game.
 
 ### Dynamic graphics memory
-Removes the VRAM limits and increases rendering command memory to improve game stability when drawing too many things at once. This tweak fixes the "directx assert" crash the vanilla game has:
+Removes VRAM limits and increases rendering command memory to improve game stability when drawing too many things at once. This tweak fixes the "directx assert" crash the vanilla game has:
 
 ![](https://raw.githubusercontent.com/grimdoomer/DeadRisingEx/master/Images/directx_assert.png)
 
