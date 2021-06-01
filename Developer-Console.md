@@ -1,13 +1,9 @@
-The developer console is a separate window that opens when you start Dead Rising and allows you to use text commands to change game behavior. This is mostly a research tool to help me reverse engineer the game and inspect various objects as I test new features. But there are some commands that general users might find useful while playing the game or testing their mods.
+The developer console works much like the in-game consoles you may have encountered in other games. It allows you to enter text commands to spawn objects, change levels, open the game's debug menu, and more.
 
-## Enabling the developer console
-The developer console can be enabled from the Settings dialog in the DeadRisingEx launcher:
+## Basic use
+The in-game developer console is always enabled and can be accessed at any time by pressing the \` (tilde) key to open it. When you start typing a command auto complete suggestions will appear, you can select an option by using the Up and Down arrow keys, and auto-complete the option by pressing the TAB key. When you are finished typing a command press ENTER to submit it. You can access previously entered commands by using the Up/Down arrow keys to cycle through the command history buffer.
 
-[[https://github.com/grimdoomer/DeadRisingEx/blob/master/Images/settings.png]]
-
-When you start the game with the developer console enabled a command prompt-looking window will open up when Dead Rising starts. This is the developer console and where you will type in all of the console commands you use. It is recommended to run the game in windowed mode in order to make Alt+Tab'ing to the console window easier. Eventually the console window will be changed to render in-game so there will be no need to Alt+Tab to a secondary window, but this is a future feature that is not yet complete.
-
-[[https://github.com/grimdoomer/DeadRisingEx/blob/master/Images/consolewindow.png]]
+![](https://github.com/grimdoomer/DeadRisingEx/blob/b5b69358d40698128eb441f0ea7c18636ced1364/Images/console.gif)
 
 ## Console commands
 Below is a list of console commands, what they do, and what parameters they take. When using the console commands it is important to note that some of these commands can crash your game if used incorrectly. These are intended for research purposes so avoid using them if you are afraid of losing any unsaved game progress.
@@ -29,6 +25,7 @@ Some console commands take parameters which are outlined in <> brackets, optiona
 
 #### Misc:
 * [print_mem_stats](#print-memory-stats)
+* [open_debug_menu](#open-debug-menu)
 
 
 ### Spawn Item
@@ -87,3 +84,10 @@ Resumes a paused move line so it will run updates, the line number must be betwe
 `enable_zombie_spawner`
 
 Enables the zombie spawner debug option. Pressing down on the left thumb-stick on the controller will spawn a bunch of zombies in the players immediate area. Must have a controller connected to use.
+
+### Open debug menu
+`open_debug_menu`
+
+Opens the game's debug menu, also known as SysMenu. This is a re-implemented version of the debug menu using the ImGui UI interface. Some of the functionality of the debug menu that was available in beta versions of the game has been removed in the final version, so some options may be missing or non-functional.
+
+![](https://github.com/grimdoomer/DeadRisingEx/blob/1d71d353fa63879cf01b942f11ed1e14c73357ef/Images/sysmenu.png)
