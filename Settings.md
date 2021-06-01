@@ -24,9 +24,6 @@ Removes VRAM limits and increases rendering command memory to improve game stabi
 
 The settings tab has miscellaneous and debug settings.
 
-### Enable console window
-Enables the developer console window which appears as a command prompt window along side the game. You can access this window by Alt+Tab'ing out of the game window while playing. It is recommended to play the game in windowed mode to make it easier to access the developer console window while playing. For a list of console commands see the [console commands](https://github.com/grimdoomer/DeadRisingEx/wiki/Developer-Console#console-commands) wiki page.
-
 ### Debug log
 Enables logging debug output to a log file. The debug log will contain information on every arc file that the game loads and can be used when troubleshooting issues with mods loading or helping me diagnose issues you might have with DeadRisingEx. It is recommended to ONLY use this setting when needed as it can affect game performance, substantially increase loading times on HDDs, and create large log files that consume disk space.
 
