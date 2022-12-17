@@ -24,6 +24,9 @@ Removes VRAM limits and increases rendering command memory to improve game stabi
 
 The settings tab has miscellaneous and debug settings.
 
+### Randomize items
+Randomizes the items spawned on the map.
+
 ### Debug log
 Enables logging debug output to a log file. The debug log will contain information on every arc file that the game loads and can be used when troubleshooting issues with mods loading or helping me diagnose issues you might have with DeadRisingEx. It is recommended to ONLY use this setting when needed as it can affect game performance, substantially increase loading times on HDDs, and create large log files that consume disk space.
 
