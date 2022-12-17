@@ -87,9 +87,9 @@ Resumes a paused move line so it will run updates, the line number must be betwe
 Enables the zombie spawner debug option. Pressing down on the left thumb-stick on the controller will spawn a bunch of zombies in the players immediate area. Must have a controller connected to use.
 
 ### Item Randomizer
-`item_randomizer`
+`item_randomizer <0/1>`
 
-Randomizes items that are spawned on the map.
+Randomizes items that are spawned on the map. Use 1 or 0 to enable or disable item randomization.
 
 ### Open debug menu
 `open_debug_menu`
