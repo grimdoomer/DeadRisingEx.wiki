@@ -15,6 +15,7 @@ Some console commands take parameters which are outlined in <> brackets, optiona
 
 #### Spawning Objects/Items:
 * [enable_zombie_spawner](#enable-zombie-spawner)
+* [item_randomizer](#item-randomizer)
 * [spawn_item](#spawn-item)
 * [spawn_object](#spawn-object)
 
@@ -84,6 +85,11 @@ Resumes a paused move line so it will run updates, the line number must be betwe
 `enable_zombie_spawner`
 
 Enables the zombie spawner debug option. Pressing down on the left thumb-stick on the controller will spawn a bunch of zombies in the players immediate area. Must have a controller connected to use.
+
+### Item Randomizer
+`item_randomizer`
+
+Randomizes items that are spawned on the map.
 
 ### Open debug menu
 `open_debug_menu`
